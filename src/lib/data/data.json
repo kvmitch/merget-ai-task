@@ -1,0 +1,448 @@
+[
+  {
+    "id": "g1",
+    "type": "goal",
+    "title": "Query Library context adds template variable overrides",
+    "agent": "claude",
+    "parent": null,
+    "updated_at": "2026-03-24T08:30:00Z"
+  },
+  {
+    "id": "g2",
+    "type": "goal",
+    "title": "User Profile",
+    "agent": "gpt",
+    "parent": "g1",
+    "updated_at": "2026-03-24T09:15:00Z"
+  },
+  {
+    "id": "g3",
+    "type": "goal",
+    "title": "User Dashboard",
+    "agent": "gemini",
+    "parent": "g2",
+    "updated_at": "2026-03-24T10:00:00Z"
+  },
+  {
+    "id": "g4",
+    "type": "goal",
+    "title": "Goal ABC",
+    "agent": "gpt",
+    "parent": "g1",
+    "updated_at": "2026-03-24T07:45:00Z"
+  },
+  {
+    "id": "g5",
+    "type": "goal",
+    "title": "Goal DEC",
+    "agent": "gemini",
+    "parent": "g4",
+    "updated_at": "2026-03-24T08:00:00Z"
+  },
+  {
+    "id": "g6",
+    "type": "goal",
+    "title": "Add responsive login form with validation",
+    "agent": "claude",
+    "parent": null,
+    "updated_at": "2026-03-24T06:00:00Z"
+  },
+  {
+    "id": "g7",
+    "type": "goal",
+    "title": "OAuth integration for third-party providers",
+    "agent": "claude",
+    "parent": "g6",
+    "updated_at": "2026-03-24T06:30:00Z"
+  },
+  {
+    "id": "g8",
+    "type": "goal",
+    "title": "Google SSO callback handler",
+    "agent": "gemini",
+    "parent": "g7",
+    "updated_at": "2026-03-24T07:00:00Z"
+  },
+  {
+    "id": "g9",
+    "type": "goal",
+    "title": "GitHub SSO callback handler",
+    "agent": "gpt",
+    "parent": "g7",
+    "updated_at": "2026-03-24T07:10:00Z"
+  },
+  {
+    "id": "g10",
+    "type": "goal",
+    "title": "Email/password validation rules",
+    "agent": "gpt",
+    "parent": "g6",
+    "updated_at": "2026-03-24T06:15:00Z"
+  },
+  {
+    "id": "g11",
+    "type": "goal",
+    "title": "Refactor API error handling to use Result types",
+    "agent": "claude",
+    "parent": null,
+    "updated_at": "2026-03-23T22:00:00Z"
+  },
+  {
+    "id": "g12",
+    "type": "goal",
+    "title": "Dark mode toggle with system preference detection",
+    "agent": "gpt",
+    "parent": null,
+    "updated_at": "2026-03-23T18:30:00Z"
+  },
+  {
+    "id": "g13",
+    "type": "goal",
+    "title": "CSS custom property theme system",
+    "agent": "claude",
+    "parent": "g12",
+    "updated_at": "2026-03-23T19:00:00Z"
+  },
+  {
+    "id": "g14",
+    "type": "goal",
+    "title": "Persist preference to local storage",
+    "agent": "gpt",
+    "parent": "g12",
+    "updated_at": "2026-03-23T19:30:00Z"
+  },
+
+  {
+    "id": "p1",
+    "type": "prompt",
+    "goal": "g1",
+    "title": "Set up template variable override mechanism",
+    "agent": "claude",
+    "parent": null,
+    "created_at": "2026-03-24T08:30:00Z"
+  },
+  {
+    "id": "p2",
+    "type": "prompt",
+    "goal": "g1",
+    "title": "Add context injection for query library",
+    "agent": "claude",
+    "parent": "p1",
+    "created_at": "2026-03-24T08:45:00Z"
+  },
+  {
+    "id": "p3",
+    "type": "prompt",
+    "goal": "g1",
+    "title": "Wire overrides into template rendering pipeline",
+    "agent": "claude",
+    "parent": "p2",
+    "created_at": "2026-03-24T09:00:00Z"
+  },
+  {
+    "id": "p4",
+    "type": "prompt",
+    "goal": "g1",
+    "title": "Handle fallback when no override is set",
+    "agent": "claude",
+    "parent": "p2",
+    "created_at": "2026-03-24T09:05:00Z"
+  },
+  {
+    "id": "p5",
+    "type": "prompt",
+    "goal": "g1",
+    "title": "Add unit tests for override precedence",
+    "agent": "claude",
+    "parent": "p3",
+    "created_at": "2026-03-24T09:10:00Z"
+  },
+  {
+    "id": "p6",
+    "type": "prompt",
+    "goal": "g2",
+    "title": "Scaffold user profile page layout",
+    "agent": "gpt",
+    "parent": null,
+    "created_at": "2026-03-24T09:15:00Z"
+  },
+  {
+    "id": "p7",
+    "type": "prompt",
+    "goal": "g2",
+    "title": "Add avatar upload and cropping",
+    "agent": "gpt",
+    "parent": "p6",
+    "created_at": "2026-03-24T09:30:00Z"
+  },
+  {
+    "id": "p8",
+    "type": "prompt",
+    "goal": "g2",
+    "title": "Connect profile form to API",
+    "agent": "gpt",
+    "parent": "p7",
+    "created_at": "2026-03-24T09:45:00Z"
+  },
+  {
+    "id": "p9",
+    "type": "prompt",
+    "goal": "g3",
+    "title": "Build dashboard widget grid",
+    "agent": "gemini",
+    "parent": null,
+    "created_at": "2026-03-24T10:00:00Z"
+  },
+  {
+    "id": "p10",
+    "type": "prompt",
+    "goal": "g3",
+    "title": "Add activity feed component",
+    "agent": "gemini",
+    "parent": "p9",
+    "created_at": "2026-03-24T10:15:00Z"
+  },
+  {
+    "id": "p11",
+    "type": "prompt",
+    "goal": "g4",
+    "title": "Define ABC module boundaries",
+    "agent": "gpt",
+    "parent": null,
+    "created_at": "2026-03-24T07:45:00Z"
+  },
+  {
+    "id": "p12",
+    "type": "prompt",
+    "goal": "g4",
+    "title": "Implement ABC core logic",
+    "agent": "gpt",
+    "parent": "p11",
+    "created_at": "2026-03-24T08:00:00Z"
+  },
+  {
+    "id": "p13",
+    "type": "prompt",
+    "goal": "g4",
+    "title": "Add error handling for ABC edge cases",
+    "agent": "gpt",
+    "parent": "p12",
+    "created_at": "2026-03-24T08:10:00Z"
+  },
+  {
+    "id": "p14",
+    "type": "prompt",
+    "goal": "g5",
+    "title": "Extend ABC with DEC variant handling",
+    "agent": "gemini",
+    "parent": null,
+    "created_at": "2026-03-24T08:00:00Z"
+  },
+  {
+    "id": "p15",
+    "type": "prompt",
+    "goal": "g6",
+    "title": "Create login form component with fields",
+    "agent": "claude",
+    "parent": null,
+    "created_at": "2026-03-24T06:00:00Z"
+  },
+  {
+    "id": "p16",
+    "type": "prompt",
+    "goal": "g6",
+    "title": "Add client-side validation with error messages",
+    "agent": "claude",
+    "parent": "p15",
+    "created_at": "2026-03-24T06:10:00Z"
+  },
+  {
+    "id": "p17",
+    "type": "prompt",
+    "goal": "g6",
+    "title": "Make form responsive across breakpoints",
+    "agent": "claude",
+    "parent": "p16",
+    "created_at": "2026-03-24T06:20:00Z"
+  },
+  {
+    "id": "p18",
+    "type": "prompt",
+    "goal": "g7",
+    "title": "Set up OAuth redirect flow",
+    "agent": "claude",
+    "parent": null,
+    "created_at": "2026-03-24T06:30:00Z"
+  },
+  {
+    "id": "p19",
+    "type": "prompt",
+    "goal": "g7",
+    "title": "Token exchange and session creation",
+    "agent": "claude",
+    "parent": "p18",
+    "created_at": "2026-03-24T06:45:00Z"
+  },
+  {
+    "id": "p20",
+    "type": "prompt",
+    "goal": "g7",
+    "title": "Handle OAuth error redirects gracefully",
+    "agent": "claude",
+    "parent": "p18",
+    "created_at": "2026-03-24T06:50:00Z"
+  },
+  {
+    "id": "p21",
+    "type": "prompt",
+    "goal": "g7",
+    "title": "Refresh token rotation logic",
+    "agent": "claude",
+    "parent": "p19",
+    "created_at": "2026-03-24T07:00:00Z"
+  },
+  {
+    "id": "p22",
+    "type": "prompt",
+    "goal": "g8",
+    "title": "Implement Google OAuth callback parsing",
+    "agent": "gemini",
+    "parent": null,
+    "created_at": "2026-03-24T07:00:00Z"
+  },
+  {
+    "id": "p23",
+    "type": "prompt",
+    "goal": "g8",
+    "title": "Map Google profile fields to user model",
+    "agent": "gemini",
+    "parent": "p22",
+    "created_at": "2026-03-24T07:15:00Z"
+  },
+  {
+    "id": "p24",
+    "type": "prompt",
+    "goal": "g9",
+    "title": "Implement GitHub OAuth callback parsing",
+    "agent": "gpt",
+    "parent": null,
+    "created_at": "2026-03-24T07:10:00Z"
+  },
+  {
+    "id": "p25",
+    "type": "prompt",
+    "goal": "g9",
+    "title": "Fetch GitHub user email from API",
+    "agent": "gpt",
+    "parent": "p24",
+    "created_at": "2026-03-24T07:20:00Z"
+  },
+  {
+    "id": "p26",
+    "type": "prompt",
+    "goal": "g10",
+    "title": "Define email and password validation schema",
+    "agent": "gpt",
+    "parent": null,
+    "created_at": "2026-03-24T06:15:00Z"
+  },
+  {
+    "id": "p27",
+    "type": "prompt",
+    "goal": "g11",
+    "title": "Replace thrown errors with Result returns in API layer",
+    "agent": "claude",
+    "parent": null,
+    "created_at": "2026-03-23T22:00:00Z"
+  },
+  {
+    "id": "p28",
+    "type": "prompt",
+    "goal": "g11",
+    "title": "Update all call sites to handle Result",
+    "agent": "claude",
+    "parent": "p27",
+    "created_at": "2026-03-23T22:30:00Z"
+  },
+  {
+    "id": "p29",
+    "type": "prompt",
+    "goal": "g11",
+    "title": "Add Result mapping utilities",
+    "agent": "claude",
+    "parent": "p27",
+    "created_at": "2026-03-23T22:20:00Z"
+  },
+  {
+    "id": "p30",
+    "type": "prompt",
+    "goal": "g11",
+    "title": "Migrate error logging to use Result context",
+    "agent": "claude",
+    "parent": "p28",
+    "created_at": "2026-03-23T23:00:00Z"
+  },
+  {
+    "id": "p31",
+    "type": "prompt",
+    "goal": "g12",
+    "title": "Detect system color scheme preference",
+    "agent": "gpt",
+    "parent": null,
+    "created_at": "2026-03-23T18:30:00Z"
+  },
+  {
+    "id": "p32",
+    "type": "prompt",
+    "goal": "g12",
+    "title": "Build toggle switch component",
+    "agent": "gpt",
+    "parent": "p31",
+    "created_at": "2026-03-23T18:45:00Z"
+  },
+  {
+    "id": "p33",
+    "type": "prompt",
+    "goal": "g12",
+    "title": "Animate transition between themes",
+    "agent": "gpt",
+    "parent": "p32",
+    "created_at": "2026-03-23T19:00:00Z"
+  },
+  {
+    "id": "p34",
+    "type": "prompt",
+    "goal": "g13",
+    "title": "Define CSS custom properties for light and dark themes",
+    "agent": "claude",
+    "parent": null,
+    "created_at": "2026-03-23T19:00:00Z"
+  },
+  {
+    "id": "p35",
+    "type": "prompt",
+    "goal": "g13",
+    "title": "Create theme mixin for component-level overrides",
+    "agent": "claude",
+    "parent": "p34",
+    "created_at": "2026-03-23T19:15:00Z"
+  },
+  {
+    "id": "p36",
+    "type": "prompt",
+    "goal": "g13",
+    "title": "Audit existing components for hardcoded colors",
+    "agent": "claude",
+    "parent": "p35",
+    "created_at": "2026-03-23T19:30:00Z"
+  },
+  {
+    "id": "p37",
+    "type": "prompt",
+    "goal": "g14",
+    "title": "Save and restore theme preference from localStorage",
+    "agent": "gpt",
+    "parent": null,
+    "created_at": "2026-03-23T19:30:00Z"
+  }
+]
